@@ -1,0 +1,6 @@
+{
+  "name": "سامانه مدیریت پروژه",
+  "description": "سیستم هوشمند و ساده مدیریت پروژه، فعالیت‌ها، کاربران و گزارش‌گیری تحت وب به همراه داشبورد مدیریتی و کنترل دسترسی نقش‌محور",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
